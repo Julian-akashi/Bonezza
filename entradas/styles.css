@@ -118,6 +118,15 @@
   color: var(--cream);
 }
 
+.sampler-image {
+  display: block;
+  width: calc(100% + 50px);
+  height: 300px;
+  margin: -23px -25px 22px;
+  object-fit: cover;
+  object-position: center;
+}
+
 .section-page-content .sampler-card .item-heading,
 .section-page-content .sampler-card > p {
   padding-right: 0;
@@ -187,6 +196,12 @@
 
   .sampler-card {
     padding: 20px 17px;
+  }
+
+  .sampler-image {
+    width: calc(100% + 34px);
+    height: 220px;
+    margin: -20px -17px 18px;
   }
 
   .sampler-card > p {
