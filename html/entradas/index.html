@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#26372e">
+  <title>Entradas | Bonezza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="../section-search.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="Bonezza, inicio"><img src="../../assets/LogoBonezza.png" alt="Bonezza"></a>
+    <div class="site-navigation">
+      <input class="menu-toggle-control visually-hidden" type="checkbox" id="mobile-menu-toggle" aria-controls="site-navigation-links">
+      <label class="menu-toggle" for="mobile-menu-toggle"><span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span><span>Menú</span></label>
+      <nav class="main-nav" id="site-navigation-links" aria-label="Secciones del menú">
+        <a href="../entradas/index.html" aria-current="page">Entradas</a><a href="../pizzas/index.html">Pizzas</a><a href="../pastas/index.html">Pastas</a><a href="../crepas/index.html">Crepas</a><a href="../bebidas/index.html">Bebidas</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section-hero" id="inicio">
+      <div><p class="eyebrow"><span class="eyebrow-line"></span> 01 / Para empezar</p><h1>Entradas</h1><p>Algo rico para compartir o para abrir el apetito.</p></div>
+      <span class="section-hero-mark" aria-hidden="true">01</span>
+    </section>
+    <section class="section-page-content">
+      <label class="search-box section-search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <span class="visually-hidden">Buscar en entradas</span>
+        <input id="section-search" type="search" placeholder="Busca una entrada..." autocomplete="off">
+        <kbd>Ctrl K</kbd>
+      </label>
+      <p class="search-status" id="search-status" aria-live="polite"></p>
+      <div class="category-title"><span class="category-number">01</span><div><p class="eyebrow">Recién hechas para ti</p><h2>El primer antojo</h2></div><span class="title-rule"></span></div>
+      <div class="menu-grid">
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>Dedos de queso</h3><span class="price">$90</span></div><p>5 piezas acompañadas de salsa pomodoro.</p></article>
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>Papas sazonadas</h3><span class="price">$90</span></div><p>Elige tu tipo de papas favoritas, sazonadas.</p></article>
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>Aros de cebolla</h3><span class="price">$90</span></div><p>200 g.</p></article>
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>Papas Bonezza</h3><span class="price">$115</span></div><p>Papas gajo gratinadas con mix de quesos y tocino.</p></article>
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>Vegetales</h3><span class="price">$49</span></div><p>Bastones de zanahoria y pepino.</p></article>
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>Alitas</h3><span class="price">$149 <small>/ $250</small></span></div><p>300 g: $149 · 600 g: $250. Bañadas en salsa, con zanahoria, pepino y papas sazonadas.</p></article>
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>Boneless</h3><span class="price">$155</span></div><p>200 g de tiras de pechuga sin hueso, con salsa a elegir. Acompañados de zanahoria, pepino y papas a elegir.</p></article>
+      </div>
+      <section class="entry-featured">
+        <div class="sauce-showcase" aria-labelledby="sauce-title">
+          <h3 id="sauce-title">Salsas a elegir:</h3>
+          <ul class="sauce-bowls">
+            <li class="sauce-bowl sauce-bbq" data-searchable><span class="sauce-name">BBQ</span><span class="sauce-peppers" aria-hidden="true"><i></i></span></li>
+            <li class="sauce-bowl sauce-mango" data-searchable><span class="sauce-name">Mango<br>habanero</span><span class="sauce-peppers" aria-hidden="true"><i></i><i></i></span></li>
+            <li class="sauce-bowl sauce-tamarindo" data-searchable><span class="sauce-name">Tamarindo<br>hot</span><span class="sauce-peppers" aria-hidden="true"><i></i><i></i></span></li>
+            <li class="sauce-bowl sauce-buffalo" data-searchable><span class="sauce-name">Buffalo</span><span class="sauce-peppers" aria-hidden="true"><i></i><i></i><i></i></span></li>
+            <li class="sauce-bowl sauce-bbq-hot" data-searchable><span class="sauce-name">BBQ hot</span><span class="sauce-peppers" aria-hidden="true"><i></i><i></i><i></i></span></li>
+          </ul>
+        </div>
+        <article class="menu-card menu-card-featured sampler-card" data-searchable>
+          <span class="card-ribbon">Para compartir</span>
+          <div class="item-heading"><h3>Sampler</h3><span class="price">$350</span></div>
+          <p>Contiene 200 g de boneless bañados en tu salsa favorita, 300 g de alitas, 3 dedos de queso, 400 g de papas gajo y vegetales.</p>
+          <p class="sampler-extra">¡Haz tu sampler de solo boneless por $35 extra!</p>
+        </article>
+      </section>
+      <p class="no-results" id="no-results" hidden>No encontramos entradas con ese nombre.</p>
+      <a class="back-to-sections" href="../index.html#secciones">← Todas las secciones</a>
+    </section>
+  </main>
+  <footer class="site-footer"><a href="../index.html" class="footer-brand">Bonezza<span>®</span></a><p>Un menú para todos los antojos.</p><div class="footer-links"><a href="https://www.instagram.com/bonezzamx/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="../index.html#sucursales">Sucursales</a></div><a href="#inicio">Volver arriba ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,118 @@
+.crepe-card {
+  position: relative;
+  padding: 36px;
+  overflow: hidden;
+  background: var(--forest);
+  color: var(--cream);
+}
+
+.crepe-card::after {
+  position: absolute;
+  right: -75px;
+  bottom: -123px;
+  width: 270px;
+  height: 270px;
+  border: 1px solid rgba(243, 237, 223, .2);
+  border-radius: 50%;
+  box-shadow: 0 0 0 19px rgba(243, 237, 223, .03), 0 0 0 39px rgba(243, 237, 223, .03);
+  content: "";
+}
+
+.crepe-card .eyebrow {
+  color: var(--gold);
+}
+
+.crepe-card h3 {
+  font-size: 29px;
+}
+
+.crepe-card .price {
+  color: var(--gold);
+}
+
+.crepe-card-layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, .8fr);
+  gap: 22px 32px;
+  align-items: start;
+}
+
+.crepe-card-copy {
+  grid-column: 1;
+}
+
+.crepe-image {
+  display: block;
+  width: 100%;
+  min-height: 225px;
+  grid-column: 2;
+  grid-row: 1;
+  border: 1px solid rgba(243, 237, 223, .2);
+  border-radius: 4px;
+  background: #e7d6b7;
+  object-fit: cover;
+}
+
+.crepe-card .ingredient-chips {
+  position: relative;
+  z-index: 1;
+  grid-column: 1 / -1;
+}
+
+.crepe-card .ingredient-chips span {
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  padding: 9px 13px;
+  border: 1px solid rgba(211, 168, 94, .42);
+  border-radius: 999px;
+  background: rgba(243, 237, 223, .08);
+  box-shadow: inset 0 1px 0 rgba(243, 237, 223, .08);
+  color: #f3eddf;
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+.crepe-card .ingredient-chips span::before {
+  width: 6px;
+  height: 6px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 2px rgba(211, 168, 94, .18);
+  color: var(--gold);
+  content: "";
+}
+
+@media (max-width: 640px) {
+  .crepe-card {
+    padding: 26px 22px;
+  }
+
+  .crepe-card-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .crepe-card-copy,
+  .crepe-card .ingredient-chips,
+  .crepe-image {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .crepe-image {
+    min-height: 0;
+    aspect-ratio: 3 / 2;
+  }
+
+  .crepe-card .ingredient-chips {
+    gap: 8px;
+  }
+
+  .crepe-card .ingredient-chips span {
+    padding: 8px 11px;
+  }
+}

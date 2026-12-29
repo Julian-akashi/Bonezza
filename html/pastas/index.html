@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#26372e">
+  <title>Pastas | Bonezza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="../section-search.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="Bonezza, inicio"><img src="../../assets/LogoBonezza.png" alt="Bonezza"></a>
+    <div class="site-navigation">
+      <input class="menu-toggle-control visually-hidden" type="checkbox" id="mobile-menu-toggle" aria-controls="site-navigation-links">
+      <label class="menu-toggle" for="mobile-menu-toggle"><span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span><span>Menú</span></label>
+      <nav class="main-nav" id="site-navigation-links" aria-label="Secciones del menú">
+        <a href="../entradas/index.html">Entradas</a><a href="../pizzas/index.html">Pizzas</a><a href="../pastas/index.html" aria-current="page">Pastas</a><a href="../crepas/index.html">Crepas</a><a href="../bebidas/index.html">Bebidas</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section-hero" id="inicio">
+      <div><p class="eyebrow"><span class="eyebrow-line"></span> 03 / Un clásico reconfortante</p><h1>Pastas</h1><p>Preparadas con salsas cremosas y sabores de la casa.</p></div>
+      <span class="section-hero-mark" aria-hidden="true">03</span>
+    </section>
+    <section class="section-page-content">
+      <label class="search-box section-search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <span class="visually-hidden">Buscar en pastas</span>
+        <input id="section-search" type="search" placeholder="Busca una pasta..." autocomplete="off">
+        <kbd>Ctrl K</kbd>
+      </label>
+      <p class="search-status" id="search-status" aria-live="polite"></p>
+      <div class="category-title"><span class="category-number">03</span><div><p class="eyebrow">Hechas al momento</p><h2>Pastas Bonezza</h2></div><span class="title-rule"></span></div>
+      <div class="menu-grid pasta-grid">
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>Pasta Bonezza</h3><span class="detail-label">Fettuccine</span></div><p>Salsa de crema chipotle, tocino, pimiento y mix de quesos.</p><div class="price-options"><span>Pollo <strong>$150</strong></span><span>Camarón <strong>$165</strong></span><span>Mixto <strong>$180</strong></span></div></article>
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>Boloñesa</h3><span class="detail-label">Espagueti</span></div><p>Salsa pomodoro, zanahoria y mix de quesos.</p><div class="price-options"><span>Carne molida <strong>$150</strong></span><span>Sin proteína <strong>$130</strong></span><span>Champiñón <strong>$150</strong></span></div></article>
+        <article class="menu-card menu-card-wide" data-searchable><div class="item-heading"><h3>Fettuccine Alfredo</h3><span class="detail-label">Con pan con mantequilla</span></div><p>Pasta fettuccine en salsa Alfredo, acompañada de rebanadas de pan con mantequilla.</p><div class="price-options"><span>Pollo <strong>$150</strong></span><span>Camarón <strong>$170</strong></span><span>Sin proteína <strong>$130</strong></span><span>Mixto <strong>$180</strong></span></div></article>
+      </div>
+      <p class="no-results" id="no-results" hidden>No encontramos pastas con ese nombre.</p>
+      <a class="back-to-sections" href="../index.html#secciones">← Todas las secciones</a>
+    </section>
+  </main>
+  <footer class="site-footer"><a href="../index.html" class="footer-brand">Bonezza<span>®</span></a><p>Un menú para todos los antojos.</p><div class="footer-links"><a href="https://www.instagram.com/bonezzamx/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="../index.html#sucursales">Sucursales</a></div><a href="#inicio">Volver arriba ↑</a></footer>
+</body>
+</html>

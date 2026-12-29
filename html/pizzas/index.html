@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#26372e">
+  <title>Pizzas | Bonezza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="../section-search.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="Bonezza, inicio"><img src="../../assets/LogoBonezza.png" alt="Bonezza"></a>
+    <div class="site-navigation">
+      <input class="menu-toggle-control visually-hidden" type="checkbox" id="mobile-menu-toggle" aria-controls="site-navigation-links">
+      <label class="menu-toggle" for="mobile-menu-toggle"><span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span><span>Menú</span></label>
+      <nav class="main-nav" id="site-navigation-links" aria-label="Secciones del menú">
+        <a href="../entradas/index.html">Entradas</a><a href="../pizzas/index.html" aria-current="page">Pizzas</a><a href="../pastas/index.html">Pastas</a><a href="../crepas/index.html">Crepas</a><a href="../bebidas/index.html">Bebidas</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section-hero" id="inicio">
+      <div><p class="eyebrow"><span class="eyebrow-line"></span> 02 / La favorita de todos</p><h1>Pizzas</h1><p>Una clásica a tu gusto o una receta especial de la casa.</p></div>
+      <span class="section-hero-mark" aria-hidden="true">02</span>
+    </section>
+    <section class="section-page-content">
+      <label class="search-box section-search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <span class="visually-hidden">Buscar pizzas, ingredientes y extras</span>
+        <input id="section-search" type="search" placeholder="Busca una pizza, ingrediente o extra..." autocomplete="off">
+        <kbd>Ctrl K</kbd>
+      </label>
+      <p class="search-status" id="search-status" aria-live="polite"></p>
+      <div class="category-title"><span class="category-number">02</span><div><p class="eyebrow">A tu manera</p><h2>Arma tu pizza clásica</h2></div><span class="title-rule"></span></div>
+      <div class="pizza-intro">
+        <div><p class="eyebrow">Escoge tus ingredientes favoritos</p><h3>Tu pizza, tus reglas</h3></div>
+        <div class="pizza-size-price"><span>2 ingredientes</span><strong>$160</strong></div>
+        <div class="pizza-size-price"><span>4 ingredientes</span><strong>$220</strong></div>
+        <p class="half-pizza-note">¿Mitad y mitad? Disponible por un costo extra.</p>
+      </div>
+      <div class="ingredients-panel"><span class="ingredients-label">Ingredientes a elegir</span><div class="ingredient-chips"><span data-searchable>Aceituna negra</span><span data-searchable>Aguacate</span><span data-searchable>Cebolla crunch</span><span data-searchable>Champiñón</span><span data-searchable>Chilorio</span><span data-searchable>Chorizo</span><span data-searchable>Espinaca</span><span data-searchable>Jamón</span><span data-searchable>Morrón</span><span data-searchable>Peperoni</span><span data-searchable>Piña</span><span data-searchable>Salchicha</span><span data-searchable>Tocino</span><span data-searchable>Philadelphia</span></div></div>
+      <div class="category-title special-title"><div><p class="eyebrow">Recetas de la casa</p><h2>Pizzas especiales</h2></div><span class="title-rule"></span></div>
+      <div class="menu-grid">
+        <article class="menu-card menu-card-new" data-searchable><div class="item-heading"><h3>Pizza norteña</h3><span class="price">$270</span></div><p>Mix de quesos, morrón, cebolla morada, 150 g de top sirloin, Philadelphia y cebollín.</p><span class="card-ribbon">Nueva</span></article>
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>Pizza gobernador</h3><span class="price">$270</span></div><p>Mix de quesos, camarones a la mantequilla con salsa gobernador, pimientos y Philadelphia.</p></article>
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>Carnívora</h3><span class="price">$260</span></div><p>Mix de quesos, chorizo, salchicha ahumada, tocino, chorizo argentino y chilorio.</p></article>
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>Mexicana</h3><span class="price">$245</span></div><p>Mix de quesos, chorizo, frijoles, jalapeño, chilorio y tomate.</p></article>
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>Bonezza</h3><span class="price">$245</span></div><p>Mix de quesos, tomate cherry, 200 g de boneless con salsa a elegir, pimiento y cebolla.</p></article>
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>Margarita</h3><span class="price">$230</span></div><p>Tomate cherry, mozzarella fresco, albahaca y tomate.</p></article>
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>4 quesos</h3><span class="price">$220</span></div><p>Combinación de gouda, manchego, Philadelphia y parmesano.</p></article>
+        <article class="menu-card" data-searchable><div class="item-heading"><h3>Hawaiana</h3><span class="price">$220</span></div><p>Mix de quesos, jamón, piña, cereza y tocino.</p></article>
+      </div>
+      <div class="category-title special-title" id="extras"><div><p class="eyebrow">El toque final</p><h2>Extras y acompañamientos</h2></div><span class="title-rule"></span></div>
+      <div class="extras-panel">
+        <ul class="extra-list">
+          <li data-searchable><span>Aceituna negra</span><strong>$15</strong></li>
+          <li data-searchable><span>Aguacate</span><strong>$30</strong></li>
+          <li data-searchable><span>Aderezos extra</span><strong>$15</strong></li>
+          <li data-searchable><span>Chilorio</span><strong>$30</strong></li>
+          <li data-searchable><span>Chorizo</span><strong>$30</strong></li>
+          <li data-searchable><span>Champiñón</span><strong>$15</strong></li>
+          <li data-searchable><span>Camarón</span><strong>$55</strong></li>
+          <li data-searchable><span>Mozzarella</span><strong>$60</strong></li>
+          <li data-searchable><span>Albahaca</span><strong>$30</strong></li>
+          <li data-searchable><span>Peperoni</span><strong>$35</strong></li>
+          <li data-searchable><span>Parmesano</span><strong>$20</strong></li>
+          <li data-searchable><span>Piña</span><strong>$20</strong></li>
+          <li data-searchable><span>Pollo</span><strong>$50</strong></li>
+          <li data-searchable><span>Porción de pan</span><strong>$23</strong></li>
+          <li data-searchable><span>Porción de queso</span><strong>$35</strong></li>
+          <li data-searchable><span>Dedo de queso (sampler)</span><strong>$25</strong></li>
+        </ul>
+      </div>
+      <p class="no-results" id="no-results" hidden>No encontramos pizzas, ingredientes ni extras con ese nombre.</p>
+      <p class="pizza-note">Prueba la norteña, no te arrepentirás.</p>
+      <a class="back-to-sections" href="../index.html#secciones">← Todas las secciones</a>
+    </section>
+  </main>
+  <footer class="site-footer"><a href="../index.html" class="footer-brand">Bonezza<span>®</span></a><p>Un menú para todos los antojos.</p><div class="footer-links"><a href="https://www.instagram.com/bonezzamx/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="../index.html#sucursales">Sucursales</a></div><a href="#inicio">Volver arriba ↑</a></footer>
+</body>
+</html>
