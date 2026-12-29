@@ -1339,13 +1339,13 @@ p {
   z-index: 1;
   top: 50%;
   right: max(38px, calc((100% - 1164px) / 2));
-  width: min(38%, 450px);
-  height: 205px;
+  width: min(30vw, 290px);
+  height: 245px;
   transform: translateY(-50%);
   border: 1px solid rgba(243, 237, 223, .2);
   border-radius: 10px;
   box-shadow: 0 12px 30px rgba(0, 0, 0, .25);
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
 }
 
@@ -1678,6 +1678,7 @@ p {
     width: 100%;
     height: 150px;
     transform: none;
+    object-fit: cover;
   }
 
   .section-hero h1 {

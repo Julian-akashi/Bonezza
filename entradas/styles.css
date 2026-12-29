@@ -121,9 +121,9 @@
 .sampler-image {
   display: block;
   width: calc(100% + 50px);
-  height: 300px;
+  height: clamp(180px, 30vw, 350px);
   margin: -23px -25px 22px;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
 }
 
@@ -200,7 +200,7 @@
 
   .sampler-image {
     width: calc(100% + 34px);
-    height: 220px;
+    height: clamp(160px, 52vw, 220px);
     margin: -20px -17px 18px;
   }
 
