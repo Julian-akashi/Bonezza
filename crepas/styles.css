@@ -86,6 +86,31 @@
   content: "";
 }
 
+@media (min-width: 851px) {
+  .crepe-card-layout {
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr);
+    grid-template-areas:
+      "copy image"
+      "ingredients image";
+    gap: 20px 34px;
+  }
+
+  .crepe-card-copy {
+    grid-area: copy;
+  }
+
+  .crepe-image {
+    height: clamp(220px, 25vw, 320px);
+    min-height: 0;
+    grid-area: image;
+    object-fit: contain;
+  }
+
+  .crepe-card .ingredient-chips {
+    grid-area: ingredients;
+  }
+}
+
 @media (max-width: 640px) {
   .crepe-card {
     padding: 26px 22px;
