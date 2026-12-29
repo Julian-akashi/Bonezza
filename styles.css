@@ -1329,6 +1329,26 @@ p {
   color: var(--cream);
 }
 
+.section-hero.has-section-image > div {
+  z-index: 2;
+  max-width: 55%;
+}
+
+.section-hero-image {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  right: max(38px, calc((100% - 1164px) / 2));
+  width: min(38%, 450px);
+  height: 205px;
+  transform: translateY(-50%);
+  border: 1px solid rgba(243, 237, 223, .2);
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .25);
+  object-fit: cover;
+  object-position: center;
+}
+
 .section-hero .eyebrow {
   color: var(--gold);
 }
@@ -1354,6 +1374,7 @@ p {
 
 .section-hero-mark {
   position: absolute;
+  z-index: 0;
   right: max(28px, calc((100% - 1190px) / 2));
   bottom: -96px;
   color: rgba(243, 237, 223, .055);
@@ -1637,6 +1658,26 @@ p {
   .section-hero {
     min-height: 225px;
     padding: 38px 23px;
+  }
+
+  .section-hero.has-section-image {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(130px, .9fr);
+    gap: 12px;
+    align-items: center;
+  }
+
+  .section-hero.has-section-image > div {
+    max-width: none;
+  }
+
+  .section-hero-image {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: 100%;
+    height: 150px;
+    transform: none;
   }
 
   .section-hero h1 {
